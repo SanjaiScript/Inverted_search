@@ -1,0 +1,9 @@
+.ssh/
+.git/
+.vscode/
+*.o
+*.out
+*.a
+*.so
+build/
+
